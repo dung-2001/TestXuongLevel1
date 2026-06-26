@@ -1,0 +1,11 @@
+========== DANH SÁCH NHÂN SỰ ==========
+Employee{idEmp=NV001, nameEmp=Nguyễn Việt Dũng, gender=true, experienceYears=6, department=Mã PB: PB01  | Tên Phòng: Phòng CNTT     , position=Mã CV: CV02  | Tên CV: Developer    | Phụ cấp: 2,000,000 VNĐ}
+
+Employee{idEmp=NV002, nameEmp=Trần Thị Mai, gender=false, experienceYears=3, department=Mã PB: PB01  | Tên Phòng: Phòng CNTT     , position=Mã CV: CV03  | Tên CV: Tester       | Phụ cấp: 1,000,000 VNĐ}
+
+Employee{idEmp=NV003, nameEmp=Lê Hoàng Nam, gender=true, experienceYears=7, department=Mã PB: PB02  | Tên Phòng: Phòng Nhân Sự  , position=Mã CV: CV01  | Tên CV: Manager      | Phụ cấp: 5,000,000 VNĐ}
+
+Employee{idEmp=NV004, nameEmp=Phạm Hồng Ngọc, gender=false, experienceYears=1, department=Mã PB: PB03  | Tên Phòng: Phòng Marketing, position=Mã CV: CV03  | Tên CV: Tester       | Phụ cấp: 1,000,000 VNĐ}
+
+Employee{idEmp=NV005, nameEmp=Đặng Anh Tú, gender=true, experienceYears=4, department=Mã PB: PB01  | Tên Phòng: Phòng CNTT     , position=Mã CV: CV02  | Tên CV: Developer    | Phụ cấp: 2,000,000 VNĐ}
+
